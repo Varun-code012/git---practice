@@ -1,2 +1,2 @@
 # git---practice
-This repository is for practicing git and github repositories.
+Practicing branching and pull request
